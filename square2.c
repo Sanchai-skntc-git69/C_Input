@@ -7,6 +7,6 @@ int main(){
     scanf("%f",&width);
     printf("Enten Heigh : ");
     scanf("%f",&heigh);
-    space = 2*(width+heigh);
+    space = width * heigh;
     printf("Space = %.2f",space);
 }
